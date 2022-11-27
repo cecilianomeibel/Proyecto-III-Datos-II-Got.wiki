@@ -1,1 +1,1 @@
-Welcome to the Proyecto-III-Datos-II-Got wiki!
+Aquí podrá encontrar las distintas secciones de la documentación externa del Proyecto III del curso Algoritmos y Estructuras de Datos II
