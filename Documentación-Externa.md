@@ -6,3 +6,4 @@ La idea de este proyecto consiste en crear un manejador de versiones llamado GOT
 
 
 ### Diagrama de Clase
+![](https://github.com/cecilianomeibel/Proyecto-III-Datos-II-Got/blob/main/Diagrama.png)
